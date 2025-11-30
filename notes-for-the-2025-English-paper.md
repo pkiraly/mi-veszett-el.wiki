@@ -6,5 +6,5 @@
 * fig. 13.
 * fig. 14.
 * fig. 15.
-* fig. 16.
+* fig. 16. -- img/abundance/v04/simulation-graph-bw.en.png
 * fig. 17.
