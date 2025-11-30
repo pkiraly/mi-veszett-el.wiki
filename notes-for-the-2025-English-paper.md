@@ -1,7 +1,7 @@
 # notes for the 2025 English paper
 
 * fig. 10.
-* fig. 11.
+* fig. 11. - img/abundance/v04.2/richnes-format-bw.en.png
 * fig. 12. - img/abundance/v04.2/richnes-lang-bw.en.png
 * fig. 13. - img/abundance/v04/3-fazisu-becsles.en.png
 * fig. 14. - János' image
