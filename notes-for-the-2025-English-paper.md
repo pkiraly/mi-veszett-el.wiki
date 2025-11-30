@@ -1,0 +1,10 @@
+# notes for the 2025 English paper
+
+* fig. 10.
+* fig. 11.
+* fig. 12.
+* fig. 13.
+* fig. 14.
+* fig. 15.
+* fig. 16.
+* fig. 17.
