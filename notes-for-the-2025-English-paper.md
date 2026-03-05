@@ -8,3 +8,70 @@
 * fig. 15. - Google Presentation
 * fig. 16. - img/abundance/v04/simulation-graph-bw.en.png
 * fig. 17. - img/abundance/v04/diversity-correlation.en.png
+
+## Generating the images:
+
+scripts/abundance/richness-v5.R
+- input:
+  - scripts/abundance/outputs4_v2/v4abundance_full
+- output:
+  - img/abundance/v04.2/richness-1600.png
+  - img/abundance/v04.2/richness.en.png
+
+scripts/abundance/richness-format-v4.2.R
+- input:
+    - scripts/abundance/outputs4_v2/v4format_XXX.csv
+    - scripts/abundance/outputs4_v2/v4format_XXX/estimation.csv
+    - scripts/abundance/outputs4_v2/v4format_XXX/overview.csv
+    - data_raw/v04/abundance/iti/format_stat.csv
+- output:
+    - img/abundance/v04.2/richnes-format-bw.png
+    - img/abundance/v04.2/richnes-format-bw.en.png
+
+scripts/abundance/richness-lang-v4.2.R
+- input:
+    - scripts/abundance/outputs4_v2/v4lang_XXX.csv
+    - scripts/abundance/outputs4_v2/v4lang_XXX/estimation.csv
+    - scripts/abundance/outputs4_v2/v4lang_XXX/overview.csv
+    - data_raw/v04/abundance/iti/lang_stat.csv
+- output:
+    - img/abundance/v04.2/richnes-lang-bw.png
+    - img/abundance/v04.2/richnes-lang-bw.en.png
+
+scripts/abundance/3-fazisu-becsles-v4.R
+- input:
+    - data_raw/rmny-v04.rds
+    - scripts/abundance/outputs4/rmk_basis/estimation.csv
+    - scripts/abundance/outputs4/rmk_basis/overview.csv
+    - scripts/abundance/outputs4/s1_basis/estimation.csv
+    - scripts/abundance/outputs4/s1_basis/overview.csv
+    - scripts/abundance/outputs4/s2_basis/estimation.csv
+    - scripts/abundance/outputs4/s2_basis/overview.csv
+- output:
+    - img/abundance/v04/3-fazisu-becsles.en.png
+    - data_raw/v04/3-fazisu-becsles.csv
+
+scripts/abundance/simulation-graph4.R
+- input:
+    - scripts/abundance/outputs4/s1_basis/estimation.csv
+    - scripts/abundance/outputs4/s1_basis/overview.csv
+    - scripts/abundance/outputs4/s2_basis/estimation.csv
+    - scripts/abundance/outputs4/s2_basis/overview.csv
+    - scripts/abundance/outputs4
+        /{s1,s2,heltai,latin}_{plus,plus_minimal,unique,increased}
+        /{estimation,overview}.csv
+- output:
+    - img/abundance/v04/simulation-graph-bw.png
+    - img/abundance/v04/simulation-graph-bw.en.png
+    - img/abundance/v04/korrelacio.png
+    - scripts/abundance/outputs4/all-estimations.csv
+    - img/abundance/v04/szimulacio.png
+
+scripts/abundance/diversity-correlation.R
+- input:
+    - scripts/abundance/outputs4
+        /{rmk,s1,s2,heltai,latin}_{basis,plus,plus_minimal,unique,increased}
+        /{estimation,overview}.csv
+- output:
+    - img/abundance/v04/diversity-correlation.png
+    - img/abundance/v04/diversity-correlation.en.png
