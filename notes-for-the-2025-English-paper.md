@@ -37,8 +37,7 @@ scripts/abundance/richness-lang-v4.2.R
     - data_raw/v04/abundance/iti/lang_stat.csv
 - output:
     - img/abundance/v04.2/richnes-lang-bw.png
-    - img/abundance/v04.2/richnes-lang-bw.en.png <br>(= _Fig. 109. Estimation by language of the regional Hungarica according to status S2
-_)
+    - img/abundance/v04.2/richnes-lang-bw.en.png <br>(= _Fig. 10. Estimation by language of the regional Hungarica according to status S2_)
 
 scripts/abundance/3-fazisu-becsles-v4.R
 - input:
