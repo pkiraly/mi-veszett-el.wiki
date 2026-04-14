@@ -28,6 +28,7 @@ scripts/abundance/richness-format-v4.2.R
 - output:
     - img/abundance/v04.2/richnes-format-bw.png
     - img/abundance/v04.2/richnes-format-bw.en.png <br>(= _Fig. 9. Estimation by format for regional Hungarica according to status S2_)
+    - scripts/abundance/outputs4_v2/all-formats.csv
 
 scripts/abundance/richness-lang-v4.2.R
 - input:
@@ -38,6 +39,7 @@ scripts/abundance/richness-lang-v4.2.R
 - output:
     - img/abundance/v04.2/richnes-lang-bw.png
     - img/abundance/v04.2/richnes-lang-bw.en.png <br>(= _Fig. 10. Estimation by language of the regional Hungarica according to status S2_)
+    - scripts/abundance/outputs4_v2/all-languages.csv
 
 scripts/abundance/3-fazisu-becsles-v4.R
 - input:
