@@ -13,7 +13,8 @@
 
 scripts/abundance/richness-v5.R
 - input:
-  - scripts/abundance/outputs4_v2/v4abundance_full
+  - scripts/abundance/outputs4_v2/v4abundance_full/overview.csv
+  - scripts/abundance/outputs4_v2/v4abundance_full/estimation.csv
 - output:
   - img/abundance/v04.2/richness-1600.png
   - img/abundance/v04.2/richness.en.png (= _Fig. 8. Minimum completeness of regional Hungarica according to status S2_)
