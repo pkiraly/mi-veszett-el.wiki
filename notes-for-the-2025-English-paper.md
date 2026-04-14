@@ -27,7 +27,7 @@ scripts/abundance/richness-format-v4.2.R
     - data_raw/v04/abundance/iti/format_stat.csv
 - output:
     - img/abundance/v04.2/richnes-format-bw.png
-    - img/abundance/v04.2/richnes-format-bw.en.png
+    - img/abundance/v04.2/richnes-format-bw.en.png<br> (= _Fig. 9. Estimation by format for regional Hungarica according to status S2_)
 
 scripts/abundance/richness-lang-v4.2.R
 - input:
