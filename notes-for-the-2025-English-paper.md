@@ -51,7 +51,8 @@ scripts/abundance/3-fazisu-becsles-v4.R
     - scripts/abundance/outputs4/s2_basis/estimation.csv
     - scripts/abundance/outputs4/s2_basis/overview.csv
 - output:
-    - img/abundance/v04/3-fazisu-becsles.en.png
+    - img/abundance/v04/3-fazisu-becsles.en.png <br>(= _Fig. 11. Estimations for regional Hungarica between 1473 and 1600
+according to status S0, S1 and S2_)
     - data_raw/v04/3-fazisu-becsles.csv
 
 scripts/abundance/simulation-graph4.R
